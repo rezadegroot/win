@@ -7,12 +7,23 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
         <div className="space-y-4">
           <Link href="/" className="inline-block" aria-label="WIN Instituut — naar home">
+            <svg width="0" height="0" className="absolute" aria-hidden="true">
+              <filter id="win-on-dark" colorInterpolationFilters="sRGB">
+                {/* Lighten navy lettering while retaining the warm gold accents. */}
+                <feColorMatrix type="matrix" values="
+                  -0.65 0 0.65 0 0.95
+                  -0.95 0 0.95 0 0.94
+                  -1.65 0 1.65 0 0.92
+                  0 0 0 1 0" />
+              </filter>
+            </svg>
             <Image
-              src="/brand/win-logo-2026.webp"
+              src="/brand/win-transparant.webp"
               alt="WIN Instituut"
-              width={257}
-              height={219}
-              className="h-20 w-auto brightness-0 invert opacity-90"
+              width={512}
+              height={512}
+              className="h-28 w-auto"
+              style={{ filter: "url(#win-on-dark)" }}
             />
           </Link>
           <p className="text-stone-400 text-sm leading-relaxed">
@@ -33,13 +44,13 @@ export function Footer() {
               href="/coaching"
               className="text-stone-400 text-sm hover:text-win-gold transition-colors"
             >
-              Performance Training &amp; Coaching
+              PTC | Psychofysieke Training &amp; Coaching
             </Link>
             <Link
               href="/mentorschap"
               className="text-stone-400 text-sm hover:text-win-gold transition-colors"
             >
-              Mentorschap
+              ISM | Integratief &amp; Systemische Mentoring
             </Link>
             <Link
               href="/organisaties"

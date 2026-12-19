@@ -1,3 +1,4 @@
+import { metDienstnamen } from '@/lib/dienstnamen'
 import Image from 'next/image'
 import Link from 'next/link'
 import { getPayload } from 'payload'
@@ -170,7 +171,7 @@ export async function DienstenKaarten(_props: DienstenKaartenBlok) {
         <h2 className="mb-4 text-center text-3xl font-bold text-win-navy md:text-4xl">Vijf manieren om met WIN te werken</h2>
         <p className="mx-auto mb-10 max-w-2xl text-center text-win-charcoal/80">Kies de ingang die het dichtst bij je vraag ligt. In een kennismaking kun je samen verder verkennen.</p>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {docs.map((card, i) => (
+          {metDienstnamen(docs).map((card, i) => (
             <Link key={card.id} href={card.route} aria-labelledby={`dienst-${card.id}`} className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-win-charcoal/10 bg-win-cream/50 p-8 shadow-sm transition-shadow hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-win-navy">
               <div className="relative z-10 flex flex-col h-full">
                 <span className="text-win-gold-ink font-bold tracking-tighter text-3xl mb-5">{nums[i]}</span>

@@ -36,12 +36,12 @@ export function Navigation() {
           onClick={() => setOpen(false)}
         >
           <Image
-            src="/brand/win-logo-2026.webp"
+            src="/brand/win-transparant.webp"
             alt="WIN Instituut"
-            width={257}
-            height={219}
+            width={512}
+            height={512}
             priority
-            className="h-14 w-auto"
+            className="h-[72px] w-auto"
           />
         </Link>
 

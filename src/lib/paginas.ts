@@ -1,3 +1,4 @@
+import { metDienstnamen } from '@/lib/dienstnamen'
 import { draftMode } from 'next/headers'
 import { getPayload } from 'payload'
 import config from '@payload-config'
@@ -13,5 +14,5 @@ export async function haalPagina(slug: string): Promise<Pagina | null> {
     draft,
     overrideAccess: draft,
   })
-  return docs[0] ?? null
+  return metDienstnamen(docs[0] ?? null)
 }
